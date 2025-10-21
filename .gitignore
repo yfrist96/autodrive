@@ -1,0 +1,24 @@
+# venv / build
+.venv/
+__pycache__/
+*.pyc
+dist/
+build/
+
+# data & artifacts
+data/raw/
+data/interim/
+data/processed/frames/
+outputs/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+*.tar
+*.tar.gz
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
